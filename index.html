@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EVA Liveo Licences</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#070b18">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="EVA Licences">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#070b18;--p1:#0e1530;--p2:#141d40;--ln:#26336a;--tx:#eef1fb;--mu:#8e9ac2;--or:#e2b24a;--or2:#ffd98a;--bl:#3b6dff;--ok:#26d07f;--red:#ff5a6e;--amb:#ffb020}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1000px 500px at 90% -10%,#2a3d9a44,transparent 60%),radial-gradient(800px 500px at -10% 110%,#7a5a1033,transparent 60%),var(--bg);color:var(--tx);font:14px/1.45 'Segoe UI',Inter,Arial,sans-serif;min-height:100vh}
+header{display:flex;align-items:center;gap:14px;padding:16px 22px;border-bottom:1px solid var(--ln);background:#070b18cc;position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}
+.logo{font-weight:900;letter-spacing:3px;font-size:13px;color:var(--or);border:1.5px solid var(--or);padding:4px 9px;border-radius:7px}
+header h1{margin:0;font-size:18px;font-weight:800}
+header small{display:block;color:var(--mu);font-size:12px;font-weight:500}
+.priv{margin-left:auto;font-size:12px;font-weight:700;color:#ffb3bd;background:#2a0a12;border:1px solid #6a2030;padding:6px 10px;border-radius:20px}
+main{display:grid;grid-template-columns:minmax(360px,560px) minmax(0,1fr);gap:18px;padding:18px 22px;max-width:1500px;margin:0 auto}
+@media(max-width:1000px){main{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,var(--p2),var(--p1));border:1px solid var(--ln);border-radius:14px;padding:16px 18px;margin-bottom:18px}
+.card h2{margin:0 0 12px;font-size:15px;font-weight:800;display:flex;align-items:center;gap:8px}
+.card h2 .sp{flex:1}
+label.f{display:block;margin-bottom:12px}
+label.f>span{display:block;font-size:11.5px;font-weight:700;color:var(--mu);text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px}
+input[type=text],input[type=date],input[type=tel],select,textarea{width:100%;background:#060914;color:var(--tx);border:1px solid var(--ln);border-radius:9px;padding:9px 11px;font:14px 'Segoe UI',Arial,sans-serif}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#6b95ff}
+input.mid{font:800 18px Consolas,monospace;letter-spacing:2px;text-transform:uppercase;color:var(--or2)}
+input:disabled{opacity:.4}
+.ck{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mu);margin-top:6px;cursor:pointer}
+.durs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+@media(max-width:520px){.durs{grid-template-columns:repeat(3,1fr)}}
+.dur{appearance:none;cursor:pointer;border:1px solid var(--ln);background:#0a1026;color:var(--tx);border-radius:10px;padding:11px 6px;font:700 14px 'Segoe UI',sans-serif;transition:.15s}
+.dur small{display:block;font-weight:600;font-size:11px;color:var(--mu);margin-top:2px}
+.dur:hover{border-color:#6b95ff}
+.dur.on{background:linear-gradient(180deg,#3b6dff,#1d43cf);border-color:#7fa2ff}
+.dur.on small{color:#dfe7ff}
+.dur.vie.on{background:linear-gradient(180deg,#e8b84f,#b98622);border-color:var(--or2);color:#1d1300}
+.dur.vie.on small{color:#3a2800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sum{background:#060914;border:1px dashed var(--ln);border-radius:10px;padding:10px 12px;margin:4px 0 12px;font-size:13.5px}
+.sum b{color:var(--or2)}
+.b{appearance:none;cursor:pointer;border:1px solid var(--ln);background:linear-gradient(180deg,#1b2654,#121a3a);color:var(--tx);padding:9px 14px;border-radius:9px;font:700 13px 'Segoe UI',sans-serif;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.b:hover{border-color:#6b95ff}
+.b.pri{background:linear-gradient(180deg,#3b6dff,#1d43cf);border-color:#7fa2ff;font-size:15px;padding:12px 18px;width:100%;justify-content:center}
+.b.or{background:linear-gradient(180deg,#e8b84f,#b98622);border-color:var(--or2);color:#1d1300}
+.b.wa{background:linear-gradient(180deg,#25d366,#128c4a);border-color:#5cf0a0;color:#03140a}
+.b.sm{padding:5px 9px;font-size:12px}
+.b.dg{color:#ff9aa8;border-color:#5a2033}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+textarea.key{min-height:96px;font:12.5px/1.4 Consolas,monospace;resize:vertical}
+.msg{min-height:20px;font-weight:600;font-size:13px;margin-top:8px}
+.msg.err{color:#ff9aa8}.msg.ok{color:#7ff0b4}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{text-align:left;color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.4px;font-weight:700;padding:7px 8px;border-bottom:1px solid var(--ln)}
+td{padding:8px;border-bottom:1px solid #1a2350;vertical-align:middle}
+tr.exp td{color:#ff9aa8}
+tr.soon td{background:#2a1d0555}
+.tag{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11px;font-weight:700;border:1px solid var(--ln);white-space:nowrap}
+.tag.vie{color:#1d1300;background:var(--or);border-color:var(--or2)}
+.tag.ok{color:#7ff0b4;border-color:#1f8a55}
+.tag.soon{color:#ffd27a;border-color:#b07a10}
+.tag.exp{color:#ff9aa8;border-color:#a3263a}
+.mono{font-family:Consolas,monospace;font-weight:700;letter-spacing:.5px}
+.empty{color:var(--mu);text-align:center;padding:20px}
+.det{background:#060914;border:1px solid var(--ln);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:13px;display:none}
+.det.on{display:block}
+.det div{display:flex;gap:8px;padding:2px 0}.det div span{color:var(--mu);min-width:120px}
+.search{max-width:260px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(30px);opacity:0;background:#121c44;border:1px solid #6b95ff;padding:10px 16px;border-radius:10px;font-weight:700;transition:.3s;pointer-events:none;z-index:50}
+#toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+header{padding-top:max(16px,env(safe-area-inset-top))}
+button.priv{cursor:pointer;font-family:inherit}
+#lock{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(900px 500px at 80% -10%,#2a3d9a55,transparent 60%),radial-gradient(700px 500px at -10% 110%,#7a5a1044,transparent 60%),var(--bg)}
+#lock.off{display:none}
+.lk{width:100%;max-width:420px;background:linear-gradient(180deg,var(--p2),var(--p1));border:1px solid var(--ln);border-radius:18px;padding:24px 22px;text-align:center;box-shadow:0 20px 60px #0008}
+.lk img{width:76px;height:76px;border-radius:18px;display:block;margin:0 auto 10px}
+.lk h1{margin:0 0 4px;font-size:21px}
+.lk p{color:var(--mu);font-size:13.5px;margin:8px 0 14px}
+.lk p b{color:var(--tx)}
+.lk input[type=password]{width:100%;background:#060914;color:var(--tx);border:1px solid var(--ln);border-radius:10px;padding:12px;font:700 17px 'Segoe UI',Arial,sans-serif;text-align:center;letter-spacing:3px;margin-bottom:10px}
+.lk input[type=password]:focus{outline:none;border-color:#6b95ff}
+.lk input[type=password]::placeholder{letter-spacing:.3px;font-weight:600;font-size:14px;color:#6f7ba6}
+.lk .b.pick{width:100%;justify-content:center;position:relative;overflow:hidden;margin-bottom:6px}
+.lk .b.pick input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.lkfn{font-size:12.5px;color:var(--ok);min-height:18px;margin-bottom:10px;word-break:break-all}
+.lklink{appearance:none;background:none;border:0;color:#8fb0ff;font:600 13px 'Segoe UI',sans-serif;margin-top:12px;cursor:pointer;text-decoration:underline}
+.lknote{font-size:11.5px!important;margin-top:16px!important}
+#lkB,#lkA{display:none}#lock.a #lkA,#lock.b #lkB{display:block}
+@media(max-width:700px){
+  input[type=text],input[type=date],input[type=tel],select,textarea{font-size:16px}
+  header{padding:12px 14px;gap:10px}header small{display:none}header h1{font-size:16px}
+  main{padding:12px 10px}.card{padding:14px 12px}
+  .priv{padding:6px 9px}
+  .b.pri{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header>
+  <span class="logo">EVA LIVEO</span>
+  <div><h1>Générateur de licences</h1><small>Crée les clés EVA1-… à envoyer aux clients après paiement</small></div>
+  <button class="priv" id="lockNow" title="Verrouiller l'application">🔒 Verrouiller</button>
+</header>
+<main>
+<section>
+  <div class="card">
+    <h2>1. Nouvelle licence</h2>
+    <label class="f"><span>Nom du client (église, chaîne…)</span><input type="text" id="cli" placeholder="Ex. Église Bethel Kinshasa" maxlength="80"></label>
+    <div class="two">
+      <label class="f"><span>WhatsApp du client (facultatif)</span><input type="tel" id="tel" placeholder="+243 …"></label>
+      <label class="f"><span>Logiciel</span><select id="prod"></select></label>
+    </div>
+    <label class="f" id="autreBox" style="display:none"><span>Code du logiciel</span><input type="text" id="autre" placeholder="ex. church-22" pattern="[a-z0-9-]+"></label>
+    <label class="f"><span>Code de l'ordinateur du client</span><input type="text" id="mid" class="mid" placeholder="EVA-XXXX-XXXX" maxlength="13">
+      <label class="ck"><input type="checkbox" id="anyMid"> Valable sur n'importe quel ordinateur (déconseillé : la clé peut être partagée)</label></label>
+    <label class="f"><span>Durée</span></label>
+    <div class="durs" id="durs">
+      <button class="dur" data-p="8j">8 jours<small>courte durée</small></button>
+      <button class="dur on" data-p="1m">1 mois<small>mensuel</small></button>
+      <button class="dur" data-p="3m">3 mois<small>trimestre</small></button>
+      <button class="dur" data-p="6m">6 mois<small>semestre</small></button>
+      <button class="dur" data-p="1y">1 an<small>annuel</small></button>
+      <button class="dur vie" data-p="vie">À vie<small>sans fin</small></button>
+    </div>
+    <div class="two" style="margin-top:12px">
+      <label class="f"><span>Début</span><input type="date" id="deb"></label>
+      <label class="f"><span>Fin (modifiable)</span><input type="date" id="fin"></label>
+    </div>
+    <div class="sum" id="sum"></div>
+    <button class="b pri" id="gen">🔑 Générer la clé</button>
+    <div class="msg" id="gmsg"></div>
+  </div>
+  <div class="card" id="outCard" style="display:none">
+    <h2>2. Clé à envoyer</h2>
+    <textarea class="key" id="out" readonly></textarea>
+    <div class="row">
+      <button class="b or" id="cpKey">Copier la clé</button>
+      <button class="b" id="cpMsg">Copier le message complet</button>
+      <a class="b wa" id="waGo" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+      <button class="b" id="shMsg" style="display:none">Partager…</button>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Vérifier une clé</h2>
+    <textarea class="key" id="chk" placeholder="Collez une clé EVA1-… pour lire son contenu" style="min-height:70px"></textarea>
+    <div class="row"><button class="b" id="chkGo">Vérifier</button></div>
+    <div class="det" id="chkOut"></div>
+  </div>
+</section>
+<section>
+  <div class="card">
+    <h2>Historique des licences <span class="sp"></span><input type="text" id="find" class="search" placeholder="Rechercher…"></h2>
+    <div style="overflow:auto"><table><thead><tr><th>Créée</th><th>Client</th><th>Logiciel</th><th>Ordinateur</th><th>Formule</th><th>Fin</th><th></th></tr></thead><tbody id="hist"></tbody></table></div>
+    <div class="row">
+      <button class="b sm" id="csv">⇩ Exporter (Excel / CSV)</button>
+      <button class="b sm" id="bak">⇩ Sauvegarder l'historique</button>
+      <label class="b sm" style="position:relative;overflow:hidden">⇧ Restaurer<input type="file" id="rest" accept=".json" style="position:absolute;inset:0;opacity:0;cursor:pointer"></label>
+    </div>
+    <p style="color:var(--mu);font-size:12px;margin:10px 0 0">L'historique est gardé dans ce navigateur. Sauvegardez-le de temps en temps. Les lignes jaunes se terminent dans moins de 7 jours : pensez à relancer le client.</p>
+  </div>
+</section>
+</main>
+<div id="toast"></div>
+<div id="lock"><div class="lk">
+  <img src="icon-192.png" alt="">
+  <h1>EVA Liveo Licences</h1>
+  <div id="lkA">
+    <p><b>Première ouverture sur cet appareil.</b><br>Choisissez votre fichier de signature <b>cle-privee.json</b> (dossier « _LICENCES EVA LIVEO (PRIVE) » de votre ordinateur), puis un code secret.</p>
+    <label class="b pick">📂 Choisir cle-privee.json<input type="file" id="lkFile" accept=".json,application/json"></label>
+    <div class="lkfn" id="lkFn"></div>
+    <input type="password" id="lkC1" placeholder="Code secret (4 caractères min.)" autocomplete="new-password">
+    <input type="password" id="lkC2" placeholder="Retapez le code" autocomplete="new-password">
+    <button class="b pri" id="lkSave">Enregistrer et ouvrir</button>
+  </div>
+  <div id="lkB">
+    <p>Entrez votre code secret pour ouvrir le générateur.</p>
+    <input type="password" id="lkCode" placeholder="Code secret" autocomplete="current-password">
+    <button class="b pri" id="lkGo">🔓 Déverrouiller</button>
+    <button class="lklink" id="lkReset">Code oublié ? Réimporter la clé</button>
+  </div>
+  <div class="msg err" id="lkMsg"></div>
+  <p class="lknote">La clé de signature est gardée chiffrée sur cet appareil et n'est jamais envoyée sur Internet. Sans le code, personne ne peut créer de licence.</p>
+</div></div>
+<script>
+'use strict';
+/* ====== Clés de signature EVA Liveo (PRIVÉ) ====== */
+/* Aucune clé privée dans ce fichier : elle est importée puis gardée chiffrée sur l'appareil. */
+let SKEY=null;
+const PUB={"kty":"EC","crv":"P-256","x":"HxAnyr9G20oynkljGjts82iDkXcZIsANpzX57BCwhaM","y":"Gvg5CELGU4V2T6ep385qmL-HZa3DkN_pIyqB2UWGCS8"};
+/* ====== Logiciels : ajoutez une ligne par nouveau logiciel licencié ====== */
+const PRODUITS=[
+  ['church-01','EVA Liveo Church 01'],
+  ['gloria-1','EVA Liveo Gloria 1'],
+  ['kinetic-3','EVA Liveo Kinetic 3'],
+  ['couronne-1','EVA Liveo Couronne 1'],
+  ['rtnc60-journaux','RTNC 60 · Journaux'],
+  ['rtnc60-magazines','RTNC 60 · Magazines et provinces'],
+  ['rtnc60-antenne','RTNC 60 · Antenne et événements'],
+  ['horizon-4','EVA Liveo Horizon 4'],
+  ['sion-9','EVA Liveo Sion 9'],
+  ['canaan-10','EVA Liveo Canaan 10'],
+  ['signal-23','EVA Liveo Signal 23'],
+  ['trompette-24','EVA Liveo Trompette 24'],
+  ['rocher-25','EVA Liveo Rocher 25'],
+  ['messager-26','EVA Liveo Messager 26'],
+  ['victoire-5','EVA Liveo Victoire 5'],
+  ['onction-6','EVA Liveo Onction 6'],
+  ['tabernacle-7','EVA Liveo Tabernacle 7'],
+  ['rempart-18','EVA Liveo Rempart 18'],
+  ['cantique-19','EVA Liveo Cantique 19'],
+  ['phare-11','EVA Liveo Phare 11'],
+  ['shalom-12','EVA Liveo Shalom 12'],
+  ['emmanuel-13','EVA Liveo Emmanuel 13'],
+  ['aurore-2','EVA Liveo Aurore 2'],
+  ['parole-14','EVA Liveo Parole 14'],
+  ['psaume-15','EVA Liveo Psaume 15'],
+  ['hosanna-16','EVA Liveo Hosanna 16'],
+  ['alliance-17','EVA Liveo Alliance 17'],
+  ['ekklesia-20','EVA Liveo Ekklesia 20'],
+  ['cristal-21','EVA Liveo Cristal 21'],
+  ['*','Tous les logiciels EVA Liveo'],
+  ['autre','Autre (saisir le code)…']
+];
+const PLAN={'8j':'8 jours','2s':'2 semaines','1m':'1 mois','3m':'3 mois','6m':'6 mois','1y':'1 an','vie':'À vie','xx':'Durée personnalisée'};
+const CONTACT={wa:'+243 814 236 850',mail:'jbkabamba1@gmail.com'};
+const HK='eva.generateur.historique';
+const $=s=>document.getElementById(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d,12)};
+const fr=e=>e>='9999'?'à vie':pd(e).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+const b64e=u=>btoa(String.fromCharCode(...new Uint8Array(u))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const b64d=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+let plan='1m',last=null;
+/* Historique : IndexedDB (grande mémoire) + copie dans localStorage si la place le permet */
+let H=[];try{H=JSON.parse(localStorage.getItem(HK)||'[]')}catch(e){}
+const DBP=new Promise(res=>{try{const r=indexedDB.open('eva-generateur',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>res(null)}catch(e){res(null)}});
+const idbGet=async k=>{const db=await DBP;if(!db)return null;return new Promise(r=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>r(q.result||null);q.onerror=()=>r(null)})};
+const idbSet=async(k,v)=>{const db=await DBP;if(!db)return false;return new Promise(r=>{const t=db.transaction('kv','readwrite');t.objectStore('kv').put(v,k);t.oncomplete=()=>r(true);t.onerror=t.onabort=()=>r(false)})};
+const saveH=async()=>{let a=false;try{localStorage.setItem(HK,JSON.stringify(H));a=true}catch(e){}const b=await idbSet(HK,JSON.stringify(H));if(!a&&!b)toast('Historique non enregistré : mémoire indisponible')};
+idbGet(HK).then(v=>{if(!v)return;try{const a=JSON.parse(v),have=new Set(H.map(r=>r.k));a.forEach(r=>{if(r&&r.k&&!have.has(r.k))H.push(r)});H.sort((x,y)=>(y.t||0)-(x.t||0));drawH()}catch(e){}});
+
+$('prod').innerHTML=PRODUITS.map(([k,n])=>`<option value="${k}">${esc(n)}${k!=='*'&&k!=='autre'?' ('+k+')':''}</option>`).join('');
+$('prod').onchange=()=>{$('autreBox').style.display=$('prod').value==='autre'?'':'none';upd()};
+$('autre').oninput=upd;
+$('deb').value=iso(new Date());
+$('mid').oninput=()=>{let v=$('mid').value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(v.startsWith('EVA'))v=v.slice(3);v=v.slice(0,8);$('mid').value=v?'EVA-'+v.slice(0,4)+(v.length>4?'-'+v.slice(4):''):'';upd()};
+$('anyMid').onchange=()=>{$('mid').disabled=$('anyMid').checked;upd()};
+$('cli').oninput=upd;
+function endFor(p,start){
+  if(p==='vie')return '9999-12-31';
+  const d=pd(start);
+  if(p==='8j'){d.setDate(d.getDate()+7);return iso(d)}
+  if(p==='2s'){d.setDate(d.getDate()+14);return iso(d)}
+  const n={'1m':1,'3m':3,'6m':6,'1y':12}[p];const day=d.getDate();
+  d.setDate(1);d.setMonth(d.getMonth()+n);
+  const last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();d.setDate(Math.min(day,last));return iso(d);
+}
+function setFin(){const e=endFor(plan,$('deb').value||iso(new Date()));$('fin').value=e>='9999'?'':e;$('fin').disabled=plan==='vie';upd()}
+document.querySelectorAll('.dur').forEach(b=>b.onclick=()=>{plan=b.dataset.p;document.querySelectorAll('.dur').forEach(x=>x.classList.toggle('on',x===b));setFin()});
+$('deb').onchange=setFin;
+$('fin').onchange=upd;
+function prodCode(){const v=$('prod').value;return v==='autre'?$('autre').value.trim().toLowerCase():v}
+function prodName(c){const p=PRODUITS.find(x=>x[0]===c);return p?p[1]:c}
+function curEnd(){return plan==='vie'?'9999-12-31':$('fin').value}
+function curPlan(){return plan!=='vie'&&$('fin').value!==endFor(plan,$('deb').value)?'xx':plan}
+function upd(){
+  const e=curEnd(),p=curPlan();
+  $('sum').innerHTML=`Formule : <b>${PLAN[p]}</b> · ${e>='9999'?'<b>licence à vie</b>':'valable jusqu\'au <b>'+(e?fr(e):'—')+'</b> inclus'}<br>Logiciel : <b>${esc(prodName(prodCode())||'—')}</b> · Ordinateur : <b>${$('anyMid').checked?'tous':esc($('mid').value||'—')}</b>`;
+}
+setFin();
+
+async function sign(obj){
+  const data=new TextEncoder().encode(JSON.stringify(obj));
+  const k=SKEY;if(!k)throw new Error('application verrouillée');
+  const sig=await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},k,data);
+  return 'EVA1-'+b64e(data)+'.'+b64e(sig);
+}
+async function verify(raw){
+  const m=/^EVA1-([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)$/.exec(String(raw||'').replace(/\s+/g,''));
+  if(!m)return{ok:false,err:'Format invalide (la clé doit commencer par EVA1-).'};
+  try{
+    const data=b64d(m[1]),k=await crypto.subtle.importKey('jwk',PUB,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
+    const ok=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},k,b64d(m[2]),data);
+    const d=JSON.parse(new TextDecoder().decode(data));
+    return ok?{ok:true,d}:{ok:false,d,err:'Signature invalide : cette clé a été modifiée ou ne vient pas de ce générateur.'};
+  }catch(e){return{ok:false,err:'Clé illisible : '+e.message}}
+}
+function msgFor(r){
+  return `Bonjour ${r.n},\n\nMerci pour votre achat ! Voici votre licence ${prodName(r.a)} (${PLAN[r.p]}${r.e>='9999'?'':', valable jusqu\'au '+fr(r.e)}) :\n\n${r.k}\n\nPour l'activer : dans OBS, ouvrez la régie, cliquez sur 🔑 en haut, collez la clé puis « Activer la licence ».\n\nAssistance : WhatsApp ${CONTACT.wa} · ${CONTACT.mail}\nEVA Liveo · Votre habillage, votre direct.`;
+}
+$('gen').onclick=async()=>{
+  const g=$('gmsg');g.className='msg err';
+  const n=$('cli').value.trim(),a=prodCode(),any=$('anyMid').checked,m=any?'*':$('mid').value,e=curEnd(),p=curPlan();
+  if(!n){g.textContent='Indiquez le nom du client.';$('cli').focus();return}
+  if(!a||!/^(\*|[a-z0-9-]+)$/.test(a)){g.textContent='Code du logiciel invalide (minuscules, chiffres, tirets).';return}
+  if(!any&&!/^EVA-[A-Z2-9]{4}-[A-Z2-9]{4}$/.test(m)){g.textContent='Code ordinateur incomplet : il ressemble à EVA-7K3F-92QD (le client le voit dans la fenêtre 🔑 de la régie).';$('mid').focus();return}
+  if(!e){g.textContent='Choisissez une date de fin.';return}
+  if(e<iso(new Date())){g.textContent='La date de fin est déjà passée.';return}
+  if(!window.crypto||!crypto.subtle){g.textContent='Navigateur non compatible : ouvrez l\'application dans Chrome, Edge ou Safari (adresse https).';return}
+  if(!SKEY){lockApp();return}
+  try{
+    const obj={v:1,a,n,m,p,i:iso(new Date()),e};
+    const k=await sign(obj);
+    last={...obj,k,tel:$('tel').value.trim(),t:Date.now()};
+    H.unshift(last);saveH();drawH();
+    $('out').value=k;$('outCard').style.display='';
+    const tel=last.tel.replace(/[^0-9]/g,'');
+    $('waGo').href='https://wa.me/'+tel+'?text='+encodeURIComponent(msgFor(last));
+    $('waGo').style.display=tel?'':'none';
+    $('shMsg').style.display=navigator.share?'':'none';
+    g.className='msg ok';g.textContent='Clé créée pour « '+n+' ». Copiez-la ou envoyez-la sur WhatsApp.';
+    $('outCard').scrollIntoView({behavior:'smooth',block:'center'});
+  }catch(err){g.textContent='Erreur : '+err.message}
+};
+async function copy(t,ok){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}toast(ok)}
+$('cpKey').onclick=()=>last&&copy(last.k,'Clé copiée');
+$('cpMsg').onclick=()=>last&&copy(msgFor(last),'Message copié : collez-le dans WhatsApp');
+$('shMsg').onclick=()=>last&&navigator.share&&navigator.share({text:msgFor(last)}).catch(()=>{});
+
+$('chkGo').onclick=async()=>{
+  const o=$('chkOut'),r=await verify($('chk').value);o.classList.add('on');
+  if(!r.d){o.innerHTML='<b style="color:#ff9aa8">'+esc(r.err)+'</b>';return}
+  const d=r.d;
+  o.innerHTML=(r.ok?'<b style="color:#7ff0b4">✔ Clé authentique</b>':'<b style="color:#ff9aa8">✖ '+esc(r.err)+'</b>')+
+   `<div><span>Client</span>${esc(d.n)}</div><div><span>Logiciel</span>${esc(prodName(d.a))}</div><div><span>Ordinateur</span>${d.m==='*'?'tous':esc(d.m)}</div><div><span>Formule</span>${esc(PLAN[d.p]||d.p)}</div><div><span>Créée le</span>${esc(fr(d.i))}</div><div><span>Fin</span>${esc(fr(d.e))}</div>`;
+};
+
+function status(r){const t=iso(new Date());if(r.e>='9999')return['vie','À vie'];if(r.e<t)return['exp','Expirée'];const left=Math.ceil((pd(r.e)-pd(t))/864e5);return left<=7?['soon',left+' j restants']:['ok','Active']}
+function drawH(){
+  const f=$('find').value.trim().toLowerCase(),tb=$('hist');
+  const rows=H.map((r,i)=>[r,i]).filter(([r])=>!f||[r.n,r.a,r.m,r.tel].join(' ').toLowerCase().includes(f));
+  if(!rows.length){tb.innerHTML='<tr><td colspan="7" class="empty">'+(H.length?'Aucun résultat.':'Aucune licence créée pour l\'instant.')+'</td></tr>';return}
+  tb.innerHTML=rows.map(([r,i])=>{const [c,l]=status(r);return `<tr class="${c==='exp'?'exp':c==='soon'?'soon':''}"><td>${esc(fr(r.i))}</td><td><b>${esc(r.n)}</b>${r.tel?'<br><small style="color:var(--mu)">'+esc(r.tel)+'</small>':''}</td><td>${esc(r.a==='*'?'Tous':r.a)}</td><td class="mono">${r.m==='*'?'tous':esc(r.m)}</td><td>${esc(PLAN[r.p]||r.p)}</td><td>${r.e>='9999'?'—':esc(fr(r.e))}<br><span class="tag ${c}">${l}</span></td><td style="white-space:nowrap"><button class="b sm" data-ck="${i}">Copier la clé</button> <button class="b sm" data-re="${i}" title="Renouveler pour ce client">↻</button> <button class="b sm dg" data-rm="${i}" title="Retirer de l'historique">✕</button></td></tr>`}).join('');
+}
+$('hist').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.ck)copy(H[+b.dataset.ck].k,'Clé copiée');
+  if(b.dataset.re){const r=H[+b.dataset.re];$('cli').value=r.n;$('tel').value=r.tel||'';
+    if(PRODUITS.some(x=>x[0]===r.a))$('prod').value=r.a;else{$('prod').value='autre';$('autre').value=r.a}$('prod').onchange();
+    $('anyMid').checked=r.m==='*';$('mid').disabled=r.m==='*';$('mid').value=r.m==='*'?'':r.m;
+    const t=iso(new Date());$('deb').value=r.e<'9999'&&r.e>t?r.e:t;setFin();window.scrollTo({top:0,behavior:'smooth'});toast('Client chargé : choisissez la durée puis Générer')}
+  if(b.dataset.rm&&confirm('Retirer cette ligne de l\'historique ? (La clé déjà envoyée reste valable.)')){H.splice(+b.dataset.rm,1);saveH();drawH()}
+};
+$('find').oninput=drawH;
+async function dl(name,txt,type){try{const f=new File([txt],name,{type});if(matchMedia('(max-width:900px)').matches&&navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:name});return}}catch(e){if(e&&e.name==='AbortError')return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('csv').onclick=()=>{const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';const L=[['Créée','Client','WhatsApp','Logiciel','Ordinateur','Formule','Fin','Clé'].map(q).join(';')].concat(H.map(r=>[r.i,r.n,r.tel,r.a,r.m,PLAN[r.p]||r.p,r.e>='9999'?'à vie':r.e,r.k].map(q).join(';')));dl('licences-eva-liveo.csv','﻿'+L.join('\r\n'),'text/csv')};
+$('bak').onclick=()=>dl('historique-licences-eva-liveo-'+iso(new Date())+'.json',JSON.stringify(H,null,1),'application/json');
+$('rest').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const a=JSON.parse(await f.text());if(!Array.isArray(a))throw 0;const have=new Set(H.map(r=>r.k));let n=0;a.forEach(r=>{if(r&&r.k&&!have.has(r.k)){H.push(r);n++}});H.sort((x,y)=>(y.t||0)-(x.t||0));saveH();drawH();toast(n+' licence(s) restaurée(s)')}catch(err){toast('Fichier non reconnu')}e.target.value=''};
+drawH();
+
+/* ====== Verrou : clé de signature chiffrée sur l'appareil ====== */
+const LK='eva.cle.chiffree',te=new TextEncoder();
+let fails=0,lastAct=Date.now(),hiddenAt=0,pickedJwk=null;
+const lkMsg=t=>{$('lkMsg').textContent=t||''};
+const lkGet=async()=>{const v=await idbGet(LK);if(v)return v;try{return JSON.parse(localStorage.getItem(LK)||'null')}catch(e){return null}};
+const lkSet=async v=>{const a=await idbSet(LK,v);let b=false;try{localStorage.setItem(LK,JSON.stringify(v));b=true}catch(e){}return a||b};
+const lkDel=async()=>{const db=await DBP;if(db)await new Promise(r=>{const t=db.transaction('kv','readwrite');t.objectStore('kv').delete(LK);t.oncomplete=t.onerror=t.onabort=()=>r()});try{localStorage.removeItem(LK)}catch(e){}};
+async function codeKey(code,salt){const base=await crypto.subtle.importKey('raw',te.encode(code),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:310000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+async function useJwk(j){
+  if(!j||j.kty!=='EC'||j.crv!=='P-256'||!j.d)throw new Error('Ce fichier n\'est pas une clé de signature (choisissez cle-privee.json).');
+  if(j.x!==PUB.x||j.y!==PUB.y)throw new Error('Cette clé ne correspond pas aux logiciels EVA Liveo.');
+  const k=await crypto.subtle.importKey('jwk',{kty:'EC',crv:'P-256',x:j.x,y:j.y,d:j.d},{name:'ECDSA',namedCurve:'P-256'},false,['sign']);
+  const t=te.encode('eva-liveo-test'),s=await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},k,t);
+  const pk=await crypto.subtle.importKey('jwk',PUB,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
+  if(!await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},pk,s,t))throw new Error('Clé de signature invalide.');
+  return k;
+}
+function openApp(k){SKEY=k;fails=0;lastAct=Date.now();['lkCode','lkC1','lkC2'].forEach(i=>$(i).value='');lkMsg('');$('lock').className='off';try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}}
+async function lockApp(){SKEY=null;last=null;$('out').value='';$('outCard').style.display='none';const has=!!(await lkGet());$('lock').className=has?'b':'a';lkMsg('');setTimeout(()=>{const i=has?$('lkCode'):null;if(i&&matchMedia('(min-width:701px)').matches)i.focus()},50)}
+$('lkFile').onchange=async e=>{const f=e.target.files[0];pickedJwk=null;$('lkFn').textContent='';lkMsg('');if(!f)return;
+  try{const j=JSON.parse(await f.text());await useJwk(j);pickedJwk={kty:'EC',crv:'P-256',x:j.x,y:j.y,d:j.d};$('lkFn').textContent='✔ '+f.name+' : clé reconnue'}catch(err){lkMsg(err instanceof SyntaxError?'Fichier illisible : choisissez cle-privee.json.':err.message)}e.target.value=''};
+$('lkSave').onclick=async()=>{
+  if(!window.crypto||!crypto.subtle){lkMsg('Navigateur non compatible : ouvrez l\'application en https dans Chrome, Edge ou Safari.');return}
+  if(!pickedJwk){lkMsg('Choisissez d\'abord le fichier cle-privee.json.');return}
+  const c1=$('lkC1').value,c2=$('lkC2').value;
+  if(c1.length<4){lkMsg('Le code doit avoir au moins 4 caractères.');$('lkC1').focus();return}
+  if(c1!==c2){lkMsg('Les deux codes sont différents.');$('lkC2').focus();return}
+  try{const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+    const ct=await crypto.subtle.encrypt({name:'AES-GCM',iv},await codeKey(c1,salt),te.encode(JSON.stringify(pickedJwk)));
+    if(!await lkSet({v:1,s:b64e(salt),iv:b64e(iv),c:b64e(ct)})){lkMsg('Impossible d\'enregistrer sur cet appareil (mémoire indisponible).');return}
+    const k=await useJwk(pickedJwk);pickedJwk=null;$('lkFn').textContent='';openApp(k);toast('Clé enregistrée sur cet appareil')}catch(err){lkMsg('Erreur : '+err.message)}
+};
+$('lkGo').onclick=async()=>{
+  const st=await lkGet();if(!st){lockApp();return}
+  const code=$('lkCode').value;if(!code){$('lkCode').focus();return}
+  $('lkGo').disabled=true;
+  try{const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(st.iv)},await codeKey(code,b64d(st.s)),b64d(st.c));
+    openApp(await useJwk(JSON.parse(new TextDecoder().decode(pt))))}
+  catch(err){fails++;$('lkCode').value='';lkMsg(err&&err.name==='OperationError'?'Code incorrect.':'Erreur : '+(err&&err.message));await new Promise(r=>setTimeout(r,Math.min(fails,10)*700));$('lkCode').focus()}
+  $('lkGo').disabled=false;
+};
+$('lkReset').onclick=async()=>{if(!confirm('Effacer la clé enregistrée sur cet appareil pour la réimporter ?\n(L\'historique des licences est conservé.)'))return;await lkDel();lockApp()};
+['lkCode'].forEach(i=>$(i).addEventListener('keydown',e=>{if(e.key==='Enter')$('lkGo').click()}));
+$('lkC2').addEventListener('keydown',e=>{if(e.key==='Enter')$('lkSave').click()});
+$('lockNow').onclick=()=>lockApp();
+['pointerdown','keydown','scroll'].forEach(ev=>addEventListener(ev,()=>{lastAct=Date.now()},{passive:true}));
+setInterval(()=>{if(SKEY&&Date.now()-lastAct>15*60000)lockApp()},30000);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)hiddenAt=Date.now();else if(SKEY&&hiddenAt&&Date.now()-hiddenAt>10*60000)lockApp()});
+lockApp();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
